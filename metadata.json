@@ -1,0 +1,5 @@
+{
+  "name": "Genius Attendance Tracker",
+  "description": "Calculate how many classes you need to attend to reach 75% attendance with a dynamic 3D interface.",
+  "requestFramePermissions": []
+}
